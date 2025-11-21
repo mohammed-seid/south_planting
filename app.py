@@ -16,7 +16,7 @@ warnings.filterwarnings('ignore')
 
 # Page configuration
 st.set_page_config(
-    page_title="ET 2025 Amhara Planting Survey Dashboard",
+    page_title="ET 2025 South Planting Survey Dashboard",
     page_icon="🌳",
     layout="wide",
     initial_sidebar_state="expanded"
